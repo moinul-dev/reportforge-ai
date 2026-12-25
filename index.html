@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ReportForge AI — Free AI Research Reports in Bangla &amp; English</title>
+<meta name="description" content="Free AI report generator in Bangla & English. Type any topic, get a structured 8-section report, download PDF, Excel, Markdown or HTML. No sign-up.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Moinul Studio">
+<link rel="canonical" href="https://reportforge-ai.pages.dev/">
+<meta name="theme-color" content="#14100c">
+<link rel="icon" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="ReportForge AI — Free AI Research Reports">
+<meta property="og:description" content="Any topic → structured report → PDF / Excel download. Bangla & English, free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reportforge-ai.pages.dev/">
+<meta property="og:site_name" content="ReportForge AI">
+<meta property="og:image" content="https://reportforge-ai.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ReportForge AI — any topic in, a real report out. Free AI research reports in Bangla and English, PDF and Excel downloads.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ReportForge AI — Free AI Research Reports">
+<meta name="twitter:description" content="Any topic → structured report → PDF / Excel download. Bangla & English, free, no sign-up.">
+<meta name="twitter:image" content="https://reportforge-ai.pages.dev/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ReportForge AI",
+  "url": "https://reportforge-ai.pages.dev/",
+  "description": "Free AI report generator in Bangla and English. Type any topic and get a structured 8-section research report, downloadable as PDF, Excel, Markdown or HTML. No sign-up.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (web browser)",
+  "inLanguage": ["en", "bn"],
+  "image": "https://reportforge-ai.pages.dev/og-image.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinul-studio.pages.dev" },
+  "featureList": [
+    "Structured 8-section AI research report from any topic",
+    "Bangla and English report languages",
+    "PDF, Excel, Markdown and HTML downloads",
+    "Report history saved in your browser",
+    "Installable PWA, no sign-up, no ads"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="/" aria-label="ReportForge AI home">
+    <span class="brand-mark">
+      <img src="logo.png" alt="ReportForge AI logo" width="30" height="30">
+    </span>
+    <span class="brand-text">ReportForge <b>AI</b></span>
+  </a>
+  <nav class="topnav">
+    <a href="/#how">How it works</a>
+    <a href="/#historySection">History</a>
+    <a class="nav-cta" href="/#forge">Forge a report</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO + FORM -->
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Free · No sign-up · Bangla &amp; English</p>
+      <h1>Any topic in.<br><span class="forge-word">A real report</span> out.</h1>
+      <p class="lede">Type a topic and ReportForge writes a structured research report — summary, key findings, pros &amp; cons, risks, recommendations and next steps — ready to download as <b>PDF</b> or <b>Excel</b>.</p>
+      <ul class="trust">
+        <li>✓ Structured 8-section report</li>
+        <li>✓ PDF · Excel · Markdown · HTML</li>
+        <li>✓ বাংলা টপিকেও চলবে</li>
+      </ul>
+    </div>
+
+    <form id="forge" class="forge-card" autocomplete="off">
+      <label class="field-label" for="topic">Research topic <span class="req">*</span></label>
+      <div class="topic-row">
+        <input id="topic" type="text" maxlength="200" placeholder="e.g. Solar power in Bangladesh / বাংলাদেশে সৌরবিদ্যুৎ" aria-describedby="topicCount">
+        <span id="topicCount" class="char-count">0/200</span>
+      </div>
+
+      <div class="chips" id="chips" aria-label="Sample topics"></div>
+
+      <div class="grid-2">
+        <div>
+          <span class="field-label" id="langLabel">Report language</span>
+          <div class="segmented" role="group" aria-labelledby="langLabel" id="langSeg">
+            <button type="button" data-lang="auto" class="on">Auto</button>
+            <button type="button" data-lang="bn">বাংলা</button>
+            <button type="button" data-lang="en">English</button>
+          </div>
+        </div>
+        <div>
+          <span class="field-label" id="depthLabel">Depth</span>
+          <div class="segmented" role="group" aria-labelledby="depthLabel" id="depthSeg">
+            <button type="button" data-depth="quick">Quick</button>
+            <button type="button" data-depth="standard" class="on">Standard</button>
+            <button type="button" data-depth="deep">Deep</button>
+          </div>
+        </div>
+      </div>
+
+      <label class="field-label" for="focus">Focus / audience <span class="optional">(optional)</span></label>
+      <input id="focus" type="text" maxlength="200" placeholder="e.g. for a small business owner, focus on cost">
+
+      <button id="generateBtn" type="submit" class="generate">
+        <span class="gen-label">Forge my report</span>
+        <span class="gen-arrow" aria-hidden="true">→</span>
+      </button>
+      <p class="fineprint">AI-generated from the model's knowledge — it does not browse the web. Verify important facts before acting on them.</p>
+
+      <div id="loading" class="loading" hidden>
+        <div class="loading-bar"><i id="loadingFill"></i></div>
+        <p id="loadingStep" class="loading-step">Reading your topic…</p>
+      </div>
+      <div id="errorBox" class="error-box" hidden>
+        <p id="errorText"></p>
+        <button type="button" id="retryBtn" class="retry">Try again</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- REPORT -->
+  <section id="reportSection" class="wrap" hidden>
+    <div class="report-toolbar">
+      <div class="report-meta" id="reportMeta"></div>
+      <div class="toolbar-actions">
+        <button type="button" id="dlPdf" class="tool-btn primary">⬇ PDF</button>
+        <button type="button" id="dlXlsx" class="tool-btn">⬇ Excel</button>
+        <button type="button" id="dlMd" class="tool-btn">Markdown</button>
+        <button type="button" id="dlHtml" class="tool-btn">HTML</button>
+        <button type="button" id="copyBtn" class="tool-btn">Copy</button>
+        <button type="button" id="printBtn" class="tool-btn">Print</button>
+      </div>
+    </div>
+    <article id="reportCard" class="report-card"></article>
+    <p class="ai-note">⚠ AI-generated report. It is a starting point for research, not a verified source — please check important facts, figures and dates before making decisions.</p>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" class="wrap how">
+    <h2>How it works</h2>
+    <div class="how-grid">
+      <div class="how-card"><span class="how-num">01</span><h3>Give a topic</h3><p>Anything — a business idea, a technology, a school subject. Bangla or English, with an optional focus like “for beginners” or “focus on cost”.</p></div>
+      <div class="how-card"><span class="how-num">02</span><h3>AI forges the report</h3><p>The model writes eight structured sections: summary, findings, details, pros &amp; cons, risks, recommendations, next steps and a final summary.</p></div>
+      <div class="how-card"><span class="how-num">03</span><h3>Download &amp; use</h3><p>Save it as a print-ready PDF, an Excel sheet, Markdown or HTML — or copy it straight into your notes, assignment or pitch.</p></div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="historySection" class="wrap history" hidden>
+    <div class="history-head">
+      <h2>Your recent reports</h2>
+      <button type="button" id="clearHistory" class="ghost-btn">Clear all</button>
+    </div>
+    <p class="history-note">Saved only in this browser — nothing is uploaded or shared.</p>
+    <div id="historyList" class="history-list"></div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <nav class="footer-nav" aria-label="ReportForge AI">
+    <a href="/">ReportForge AI home</a>
+    <a href="/#forge">Forge a free report</a>
+    <a href="/#how">How it works</a>
+    <a href="/#historySection">Your recent reports</a>
+  </nav>
+  <p><b>ReportForge AI</b> — built by <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">Moinul Studio</a>. Free on Cloudflare's edge; a daily free AI quota applies, so very heavy days may pause generation until 00:00 UTC.</p>
+  <p class="footer-small">Want a tool like this for your business? <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">See Moinul Studio →</a></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="lib/html2canvas.min.js" defer></script>
+<script src="lib/jspdf-loader.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

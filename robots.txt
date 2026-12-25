@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://reportforge-ai.pages.dev/sitemap.xml
