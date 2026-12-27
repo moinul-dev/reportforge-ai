@@ -5,7 +5,7 @@ English), get a structured 8-section report — executive summary, key findings,
 details, pros & cons, risks, recommendations, next steps, final summary — and
 download it as PDF, Excel (.xlsx), Markdown or HTML.
 
-**Live:** https://reportforge-ai.pages.dev
+**Live:** https://reportforge.moinulstudio.xyz
 
 ## How it works
 
@@ -25,7 +25,7 @@ download it as PDF, Excel (.xlsx), Markdown or HTML.
 Deployed to Cloudflare Pages by direct upload (the deploy script is kept
 outside this repo); it attaches `_worker.js` and sets the Workers AI binding
 on the Pages project. `wrangler.toml` records the same binding for reference. QA: `node tests/qa.js` (local, mocked AI) or
-`QA_BASE=https://reportforge-ai.pages.dev/ node tests/qa.js` (live, real AI).
+`QA_BASE=https://reportforge.moinulstudio.xyz/ node tests/qa.js` (live, real AI).
 
 ## SEO
 
