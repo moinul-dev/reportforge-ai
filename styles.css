@@ -320,3 +320,11 @@ html[data-theme=dark] .how-card p,html[data-theme=dark] .how-card h3{color:#ddd3
 html[data-theme=dark] .history-item,html[data-theme=dark] .history-card{background:#201b16;color:#f0e8d8;border-color:#f0e8d8}
 html[data-theme=dark] footer{border-top-color:#f0e8d8}
 html[data-theme=dark] .theme-toggle{background:#f0e8d8;color:#171410;border-color:#f0e8d8;box-shadow:4px 4px 0 #000}
+
+/* audit: light footer contrast (was cream-on-cream) */
+.footer{color:var(--muted)} .footer-nav a{color:var(--ink)} .footer-nav a:hover{color:var(--accent)}
+.footer a{color:var(--accent);font-weight:600}
+html[data-theme=dark] .footer{color:#b8ae9c} html[data-theme=dark] .footer-nav a{color:#f0e8d8}
+.footer-nav a{display:inline-block;padding:6px 2px} .chip{min-height:36px}
+
+.req{color:#b3402a}
