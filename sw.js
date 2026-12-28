@@ -1,4 +1,4 @@
-const CACHE = "reportforge-v4";
+const CACHE = "reportforge-v6";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "lib/html2canvas.min.js", "lib/jspdf-loader.js",
   "lib/jspdf.p1.txt", "lib/jspdf.p2.txt", "lib/jspdf.p3.txt", "lib/jspdf.p4.txt",

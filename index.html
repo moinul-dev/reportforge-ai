@@ -7,7 +7,7 @@
 <meta name="description" content="Free AI report generator in Bangla & English. Type any topic, get a structured 8-section report, download PDF, Excel, Markdown or HTML. No sign-up.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Moinul Studio">
-<link rel="canonical" href="https://reportforge-ai.pages.dev/">
+<link rel="canonical" href="https://reportforge.moinulstudio.xyz/">
 <meta name="theme-color" content="#14100c">
 <link rel="icon" href="icons/favicon-64.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -15,29 +15,29 @@
 <meta property="og:title" content="ReportForge AI — Free AI Research Reports">
 <meta property="og:description" content="Any topic → structured report → PDF / Excel download. Bangla & English, free, no sign-up.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://reportforge-ai.pages.dev/">
+<meta property="og:url" content="https://reportforge.moinulstudio.xyz/">
 <meta property="og:site_name" content="ReportForge AI">
-<meta property="og:image" content="https://reportforge-ai.pages.dev/og-image.png">
+<meta property="og:image" content="https://reportforge.moinulstudio.xyz/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ReportForge AI — any topic in, a real report out. Free AI research reports in Bangla and English, PDF and Excel downloads.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ReportForge AI — Free AI Research Reports">
 <meta name="twitter:description" content="Any topic → structured report → PDF / Excel download. Bangla & English, free, no sign-up.">
-<meta name="twitter:image" content="https://reportforge-ai.pages.dev/og-image.png">
+<meta name="twitter:image" content="https://reportforge.moinulstudio.xyz/og-image.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "ReportForge AI",
-  "url": "https://reportforge-ai.pages.dev/",
+  "url": "https://reportforge.moinulstudio.xyz/",
   "description": "Free AI report generator in Bangla and English. Type any topic and get a structured 8-section research report, downloadable as PDF, Excel, Markdown or HTML. No sign-up.",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Any (web browser)",
   "inLanguage": ["en", "bn"],
-  "image": "https://reportforge-ai.pages.dev/og-image.png",
+  "image": "https://reportforge.moinulstudio.xyz/og-image.png",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinul-studio.pages.dev" },
+  "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinulstudio.xyz" },
   "featureList": [
     "Structured 8-section AI research report from any topic",
     "Bangla and English report languages",
@@ -49,8 +49,10 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>body{font-family:"Source Serif 4",Georgia,serif}h1,h2{font-family:"Playfair Display",Georgia,serif}</style>
+<script>(function(){try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -77,9 +79,9 @@
       <h1>Any topic in.<br><span class="forge-word">A real report</span> out.</h1>
       <p class="lede">Type a topic and ReportForge writes a structured research report — summary, key findings, pros &amp; cons, risks, recommendations and next steps — ready to download as <b>PDF</b> or <b>Excel</b>.</p>
       <ul class="trust">
-        <li>✓ Structured 8-section report</li>
-        <li>✓ PDF · Excel · Markdown · HTML</li>
-        <li>✓ বাংলা টপিকেও চলবে</li>
+        <li>— Structured 8-section report</li>
+        <li>— PDF · Excel · Markdown · HTML</li>
+        <li>— বাংলা টপিকেও চলবে</li>
       </ul>
     </div>
 
@@ -90,7 +92,7 @@
         <span id="topicCount" class="char-count">0/200</span>
       </div>
 
-      <div class="chips" id="chips" aria-label="Sample topics"></div>
+      <div class="topic-list" id="chips" aria-label="Sample topics"></div>
 
       <div class="grid-2">
         <div>
@@ -136,16 +138,16 @@
     <div class="report-toolbar">
       <div class="report-meta" id="reportMeta"></div>
       <div class="toolbar-actions">
-        <button type="button" id="dlPdf" class="tool-btn primary">⬇ PDF</button>
-        <button type="button" id="dlXlsx" class="tool-btn">⬇ Excel</button>
-        <button type="button" id="dlMd" class="tool-btn">Markdown</button>
-        <button type="button" id="dlHtml" class="tool-btn">HTML</button>
-        <button type="button" id="copyBtn" class="tool-btn">Copy</button>
-        <button type="button" id="printBtn" class="tool-btn">Print</button>
+        <button type="button" id="dlPdf" class="tool-btn primary">PDF</button>
+        <button type="button" id="dlXlsx" class="tool-btn tb-1">Excel</button>
+        <button type="button" id="dlMd" class="tool-btn tb-2">Markdown</button>
+        <button type="button" id="dlHtml" class="tool-btn tb-3">HTML</button>
+        <button type="button" id="copyBtn" class="tool-btn tb-4">Copy</button>
+        <button type="button" id="printBtn" class="tool-btn tb-5">Print</button>
       </div>
     </div>
     <article id="reportCard" class="report-card"></article>
-    <p class="ai-note">⚠ AI-generated report. It is a starting point for research, not a verified source — please check important facts, figures and dates before making decisions.</p>
+    <p class="ai-note">AI-generated report. It is a starting point for research, not a verified source — please check important facts, figures and dates before making decisions.</p>
   </section>
 
   <!-- HOW -->
@@ -176,8 +178,8 @@
     <a href="/#how">How it works</a>
     <a href="/#historySection">Your recent reports</a>
   </nav>
-  <p><b>ReportForge AI</b> — built by <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">Moinul Studio</a>. Free on Cloudflare's edge; a daily free AI quota applies, so very heavy days may pause generation until 00:00 UTC.</p>
-  <p class="footer-small">Want a tool like this for your business? <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">See Moinul Studio →</a></p>
+  <p><b>ReportForge AI</b> — built by <a href="https://moinulstudio.xyz" target="_blank" rel="noopener">Moinul Studio</a>. Free on Cloudflare's edge; a daily free AI quota applies, so very heavy days may pause generation until 00:00 UTC.</p>
+  <p class="footer-small">Want a tool like this for your business? <a href="https://moinulstudio.xyz" target="_blank" rel="noopener">See Moinul Studio →</a></p>
 </footer>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -185,5 +187,7 @@
 <script src="lib/html2canvas.min.js" defer></script>
 <script src="lib/jspdf-loader.js" defer></script>
 <script src="app.js" defer></script>
+<button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Light / dark">◐ <span>Dark</span></button>
+<script>(function(){var b=document.querySelector('.theme-toggle');function s(){var d=document.documentElement.dataset.theme==='dark';b.querySelector('span').textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d?'true':'false');}s();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('theme',d);}catch(e){}s();});})();</script>
 </body>
 </html>
